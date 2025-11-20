@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Valdemiro Luameiro — Portfólio</title>
+  <meta name="description" content="Portfólio de Valdemiro Luameiro — Administrador de Sistemas e Desenvolvedor" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <a class="logo" href="#home">Valdemiro<span class="accent">.</span></a>
+      <nav class="nav">
+        <a href="#about">Sobre</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experiência</a>
+        <a href="#projects">Projetos</a>
+        <a href="#contact" class="cta">Contactar</a>
+        <button id="theme-toggle" aria-label="Alternar tema">🌓</button>
+      </nav>
+      <button id="menu-btn" class="menu-btn" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-image">
+          <img src="profile.jpg" alt="Valdemiro Luameiro" class="profile-photo">
+        </div>
+        <div class="hero-content">
+          <h1>Olá, eu sou <span class="name">Valdemiro Luameiro</span></h1>
+          <p class="lead">Desenvolvedor Full Stack — especialista em Node.js, Python, Golang e Vue.js, com forte experiência em arquitetura de sistemas e DevOps.</p>
+          <div class="hero-contacts">
+            <a href="tel:+244946871059" class="pill">📞 +244 946 871 059</a>
+            <a href="mailto:valdimiro.luameiro@hotmail.com" class="pill">✉️ valdimiro.luameiro@hotmail.com</a>
+          </div>
+          <div class="actions">
+            <a href="#projects" class="btn primary">Ver Projetos</a>
+            <a href="#contact" class="btn outline">Contactar</a>
+          </div>
+        </div>
+
+        <div class="hero-card glass">
+          <h3>Resumo Rápido</h3>
+          <p>Desenvolvedor Full Stack com sólida experiência em criar aplicações web escaláveis, APIs RESTful e soluções completas de backend a frontend.</p>
+          <ul class="quick-list">
+            <li>Backend: Node.js, Python, Golang</li>
+            <li>Frontend: Vue.js, HTML5, CSS3, JavaScript</li>
+            <li>Infraestrutura: Docker, Linux, CI/CD</li>
+            <li>Databases: PostgreSQL, MySQL, MongoDB</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>Sobre</h2>
+        <p class="muted">Desenvolvedor Full Stack apaixonado por criar soluções elegantes e eficientes. Especializado em arquitetura de aplicações modernas, APIs escaláveis e experiências de usuário fluidas.</p>
+        <div class="about-grid">
+          <div class="card glass">
+            <h3>Formação</h3>
+            <p>Engenharia Informática (3º ano) — foco em desenvolvimento de software e arquitetura de sistemas.</p>
+          </div>
+          <div class="card glass">
+            <h3>Stack Principal</h3>
+            <p>Node.js, Express, NestJS, Vue.js, Python, Golang, PostgreSQL, Docker, Git.</p>
+          </div>
+          <div class="card glass">
+            <h3>Objetivo</h3>
+            <p>Desenvolver aplicações robustas e escaláveis, aplicando clean code, design patterns e as melhores práticas de desenvolvimento.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <p class="muted">Stack tecnológico e ferramentas de desenvolvimento.</p>
+
+        <div class="skills-grid">
+          <div class="skill">
+            <h4>Backend Development</h4>
+            <div class="bar" data-score="95"><span></span></div>
+            <small>Node.js, Express, NestJS, Python (Django/Flask), Golang, REST APIs, GraphQL</small>
+          </div>
+
+          <div class="skill">
+            <h4>Frontend Development</h4>
+            <div class="bar" data-score="85"><span></span></div>
+            <small>Vue.js, JavaScript ES6+, HTML5, CSS3, Responsive Design, Flutter</small>
+          </div>
+
+          <div class="skill">
+            <h4>Databases & ORMs</h4>
+            <div class="bar" data-score="90"><span></span></div>
+            <small>PostgreSQL, MySQL, MongoDB, Prisma, TypeORM, Sequelize</small>
+          </div>
+
+          <div class="skill">
+            <h4>DevOps & Tools</h4>
+            <div class="bar" data-score="85"><span></span></div>
+            <small>Docker, Git, Linux, CI/CD, Nginx, PM2, Zabbix</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <h2>Experiência</h2>
+        <p class="muted">Projetos e realizações como desenvolvedor full stack.</p>
+
+        <div class="timeline">
+          <article class="timeline-item glass">
+            <h3>Desenvolvedor Full Stack — Freelance & Remoto</h3>
+            <span class="meta">2022 — 2025</span>
+            <p>Desenvolvimento de aplicações completas para diversos clientes: CriaFit, Rebobinador Express e outros. Stack: Vue.js no frontend, Node.js/Express no backend, integração com APIs de pagamento (Stripe, PagSeguro), PostgreSQL e deploy em ambiente Linux com Docker.</p>
+          </article>
+
+          <article class="timeline-item glass">
+            <h3>Full Stack Developer & SysAdmin — JTDL Holding</h3>
+            <span class="meta">2019 — 2025</span>
+            <p>Desenvolvimento de sistemas internos de automação e monitoramento. Criação de APIs REST para integração de sistemas, desenvolvimento de dashboards web e implementação de alertas em tempo real via WhatsApp API. Stack: Python, Node.js, Linux, Docker.</p>
+          </article>
+
+          <article class="timeline-item glass">
+            <h3>Backend Developer — NGET</h3>
+            <span class="meta">2017 — 2019</span>
+            <p>Desenvolvimento de APIs backend com Flask/Django, implementação de OCR para processamento de documentos, criação de sistemas de gestão de pedidos e integração com bases de dados relacionais.</p>
+          </article>
+        </div>
+
+        <p class="source-note">Informações extraídas do seu CV enviado. :contentReference[oaicite:1]{index=1}</p>
+      </div>
+    </section>
+
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2>Projetos Selecionados</h2>
+        <div class="carousel-container">
+          <button class="carousel-btn prev" onclick="moveCarousel(-1)">‹</button>
+          
+          <div class="carousel-wrapper">
+            <div class="carousel-track">
+              
+              <div class="project-card carousel-item">
+                <div class="project-image">
+                  <a href="https://jldiconsultoria.ao/" target="_blank" rel="noopener">
+                    <img src="jldi.png" alt="JLDI Consultoria">
+                  </a>
+                </div>
+                <h4>Website Corporativo — JLDI Consultoria</h4>
+                <p>Website institucional moderno e responsivo para empresa de consultoria. Design profissional com foco em UX/UI, otimizado para SEO e performance.</p>
+                <div class="project-tags">
+                  <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span>
+                </div>
+                <a href="https://jldiconsultoria.ao/" target="_blank" rel="noopener" class="project-link">Ver Site →</a>
+              </div>
+
+              <div class="project-card carousel-item">
+                <div class="project-image">
+                  <a href="https://careconnect.co.ao/about.html" target="_blank" rel="noopener">
+                    <img src="care.png" alt="Care Connect">
+                  </a>
+                </div>
+                <h4>Plataforma Digital — Care Connect</h4>
+                <p>Plataforma web para serviços de saúde com interface intuitiva e moderna. Sistema de agendamento e gestão de pacientes com foco em acessibilidade.</p>
+                <div class="project-tags">
+                  <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>UI/UX</span>
+                </div>
+                <a href="https://careconnect.co.ao/about.html" target="_blank" rel="noopener" class="project-link">Ver Site →</a>
+              </div>
+
+              <div class="project-card carousel-item">
+                <h4>Marketplace B2B/B2C — Rebobinador Express</h4>
+                <p>Plataforma full stack completa: frontend responsivo em Vue.js, API RESTful em Node.js/Express, autenticação JWT, integração com gateways de pagamento (Stripe/PagSeguro) e PostgreSQL.</p>
+                <div class="project-tags">
+                  <span>Vue.js</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>JWT</span>
+                </div>
+              </div>
+
+              <div class="project-card carousel-item">
+                <h4>API de Monitoramento Real-Time</h4>
+                <p>Sistema full stack de alertas instantâneos via WhatsApp API. Backend em Python com integração Zabbix, frontend para visualização de status e dashboard de métricas.</p>
+                <div class="project-tags">
+                  <span>Python</span><span>REST API</span><span>WebSocket</span><span>Vue.js</span>
+                </div>
+              </div>
+
+              <div class="project-card carousel-item">
+                <h4>Plataforma de Gestão — CriaFit</h4>
+                <p>Sistema completo para gestão de academias: painel administrativo, agendamento de aulas, gestão de clientes e relatórios. Stack full JavaScript/TypeScript.</p>
+                <div class="project-tags">
+                  <span>Vue.js</span><span>NestJS</span><span>TypeORM</span><span>PostgreSQL</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+          
+          <button class="carousel-btn next" onclick="moveCarousel(1)">›</button>
+        </div>
+        
+        <div class="carousel-dots"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="glass contact-card">
+          <h2>Contacte-me</h2>
+          <p class="muted">Estou disponível para novas oportunidades e colaborações.</p>
+
+          <form id="contact-form" action="#" onsubmit="handleContact(event)">
+            <label>
+              Nome
+              <input type="text" id="name" required>
+            </label>
+            <label>
+              Email
+              <input type="email" id="email" required>
+            </label>
+            <label>
+              Mensagem
+              <textarea id="message" rows="5" required></textarea>
+            </label>
+            <div class="form-actions">
+              <button class="btn primary" type="submit">Enviar</button>
+              <a class="btn outline" href="mailto:valdimiro.luameiro@hotmail.com">Enviar por Email</a>
+            </div>
+            <p id="form-status" class="muted small"></p>
+          </form>
+
+          <p class="muted small">Telefone: <a href="tel:+244946871059">+244 946 871 059</a></p>
+        </div>
+
+        <div class="map-card glass">
+          <h3>Resumo de Contato</h3>
+          <ul>
+            <li><strong>Nome:</strong> Valdemiro Luameiro</li>
+            <li><strong>Telefone:</strong> +244 946 871 059</li>
+            <li><strong>Email:</strong> valdimiro.luameiro@hotmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Valdemiro Luameiro — Full Stack Developer</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
